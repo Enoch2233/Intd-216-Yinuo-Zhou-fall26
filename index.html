@@ -1,0 +1,302 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REKNOCK | Box Design and Prototyping</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+
+        <h1>REKNOCK</h1>
+
+        <p>An Early Warning System for the Wilderness</p>
+
+        <img
+            src="images/reknock-hero.jpg"
+            alt="The final REKNOCK wooden sensor box and map prototype"
+            width="1200"
+            height="600"
+        >
+
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="#what">What it is</a></li>
+                <li><a href="#who">Who it's for</a></li>
+                <li><a href="#how">How it works</a></li>
+                <li><a href="#remix">The remix</a></li>
+                <li><a href="#made">How it was made</a></li>
+                <li><a href="#source">Source on GitHub</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <!-- SECTION 1 -->
+        <section id="what">
+
+            <h2>What it is</h2>
+
+            <p>
+                REKNOCK is an early warning system designed
+                for people in wilderness environments. The
+                project uses small wooden sensor boxes to
+                detect changes in temperature and physical
+                knocks. These boxes can be placed in different
+                locations and connected to a central monitoring
+                station.
+            </p>
+
+            <p>
+                Our prototype uses Arduino, sensors, and LED
+                lights to show how this system could work.
+                When a sensor detects an event, an LED on
+                the map lights up to show its location.
+                The goal is to help people notice possible
+                dangers earlier and understand what is
+                happening around them.
+            </p>
+
+        </section>
+
+        <!-- SECTION 2 -->
+        <section id="who">
+
+            <h2>Who it's for</h2>
+
+            <p>
+                REKNOCK is designed for people who work or
+                spend time in remote outdoor environments.
+                This could include forest workers, park
+                rangers, researchers, and people monitoring
+                wilderness areas.
+            </p>
+
+            <p>
+                In remote locations, internet connections
+                and electricity may not always be available.
+                People may also have difficulty checking
+                different locations at the same time.
+                Our design explores how a simple physical
+                warning system could help with this problem.
+            </p>
+
+            <p>
+                Instead of depending on a complicated screen
+                interface, REKNOCK uses small sensors and
+                visible LED signals. This makes the
+                information easier to understand at a glance.
+                The current model is an early prototype,
+                but the idea could be developed further
+                for real outdoor monitoring.
+            </p>
+
+        </section>
+
+        <!-- SECTION 3 -->
+        <section id="how">
+
+            <h2>How it works</h2>
+
+            <p>
+                The REKNOCK prototype uses an Arduino UNO
+                as its main controller. We connected two
+                different sensors to test how the system
+                responds to changes in its environment.
+            </p>
+
+            <h3>Knock Detection</h3>
+
+            <p>
+                A piezo sensor detects physical knocks
+                or vibrations. When the sensor receives
+                a strong enough knock, the Arduino turns
+                on a green LED. This shows that an event
+                has been detected.
+            </p>
+
+            <h3>Temperature Detection</h3>
+
+            <p>
+                We also use an MCP9700AE temperature sensor.
+                The Arduino reads the temperature and
+                compares it with a set threshold. When
+                the temperature goes above 25 degrees
+                Celsius, a red LED turns on.
+            </p>
+
+            <h3>Location Map</h3>
+
+            <p>
+                The LED lights are placed on a physical
+                map to represent different sensor locations.
+                This allows the viewer to understand
+                where an event is happening without
+                reading detailed information on a screen.
+            </p>
+
+            <figure>
+                <img
+                    src="images/reknock-circuit.jpg"
+                    alt="Arduino UNO connected to the knock sensor, temperature sensor, and LED lights"
+                    width="720"
+                    height="405"
+                    loading="lazy"
+                >
+                <figcaption>
+                    Figure 1. Arduino circuit and sensor testing.
+                </figcaption>
+            </figure>
+
+        </section>
+
+        <!-- SECTION 4 -->
+        <section id="remix">
+
+            <h2>The remix</h2>
+
+            <p>
+                Our project combines existing electronic
+                components in a different way. Arduino
+                boards, temperature sensors, and piezo
+                sensors are commonly used in small
+                electronics projects. We wanted to
+                explore how these simple components
+                could become part of a larger warning
+                system.
+            </p>
+
+            <p>
+                Instead of showing sensor information
+                on a computer screen, we connected
+                the signals to LED lights on a
+                physical map. We also designed a
+                wooden box to protect the sensors
+                and make the prototype look more
+                like a real outdoor device.
+            </p>
+
+            <p>
+                This remix helped us think about
+                how physical objects, electronics,
+                and information design can work
+                together. Our goal was not to
+                create a finished commercial product,
+                but to test a new way of communicating
+                environmental information.
+            </p>
+
+            <figure>
+                <img
+                    src="images/reknock-how.jpg"
+                    alt="REKNOCK wooden box design with finger joints and sensor openings"
+                    width="720"
+                    height="405"
+                    loading="lazy"
+                >
+                <figcaption>
+                    Figure 2. Wooden sensor box design.
+                </figcaption>
+            </figure>
+
+        </section>
+
+        <!-- SECTION 5 -->
+        <section id="made">
+
+            <h2>How it was made</h2>
+
+            <h3>Research and Planning</h3>
+
+            <p>
+                We started by discussing the purpose
+                of our device and how people might
+                use it in a wilderness environment.
+                We made sketches and planned how
+                the sensors, Arduino, and map
+                could work together.
+            </p>
+
+            <h3>Box Design</h3>
+
+            <p>
+                My partner Ryan and I designed a
+                wooden sensor box using Illustrator.
+                The box measures 80 by 80 by 80 mm
+                and uses 3 mm plywood. We designed
+                finger joints to connect the sides,
+                ventilation holes for the temperature
+                sensor, and openings for the wires
+                and knock sensor.
+            </p>
+
+            <h3>Arduino Prototyping</h3>
+
+            <p>
+                We connected the sensors to an
+                Arduino UNO using breadboards and
+                jumper wires. During testing, we
+                adjusted the code and checked
+                whether the LED lights responded
+                correctly to knocks and temperature
+                changes.
+            </p>
+
+            <h3>Testing and Reflection</h3>
+
+            <p>
+                One challenge was organizing the
+                wires and connecting the sensor
+                box to the map. We also had to
+                think about the size of the box
+                and where to place each component.
+                Through this process, we learned
+                more about physical prototyping,
+                basic electronics, and how to
+                communicate information through
+                simple visual signals.
+            </p>
+
+            <figure>
+                <img
+                    src="images/reknock-process.jpg"
+                    alt="REKNOCK box fabrication and prototype assembly process"
+                    width="720"
+                    height="405"
+                    loading="lazy"
+                >
+                <figcaption>
+                    Figure 3. Building and testing the REKNOCK prototype.
+                </figcaption>
+            </figure>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer id="source">
+
+        <p>REKNOCK - Box Design and Prototyping</p>
+        <p>Created by Enoch Zhou and Ryan</p>
+        <p>INTD-216 | Emily Carr University of Art + Design</p>
+        <p>
+            Source:
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer">
+                GitHub
+            </a>
+        </p>
+
+    </footer>
+
+</body>
+</html>
